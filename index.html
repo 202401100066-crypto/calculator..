@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+
+        <h2>Calculator</h2>
+
+        <!-- Calculator Display -->
+        <input type="text" id="display"
+               placeholder="0" readonly>
+
+        <!-- Calculator Buttons -->
+        <div class="buttons">
+
+            <button onclick="clearAll()" class="clear">AC</button>
+            <button onclick="clearEntry()" class="clear">C</button>
+            <button onclick="percentage()" class="operator">%</button>
+            <button onclick="chooseOperator('/')" class="operator">÷</button>
+
+            <button onclick="appendNumber('7')">7</button>
+            <button onclick="appendNumber('8')">8</button>
+            <button onclick="appendNumber('9')">9</button>
+            <button onclick="chooseOperator('*')" class="operator">×</button>
+
+            <button onclick="appendNumber('4')">4</button>
+            <button onclick="appendNumber('5')">5</button>
+            <button onclick="appendNumber('6')">6</button>
+            <button onclick="chooseOperator('-')" class="operator">−</button>
+
+            <button onclick="appendNumber('1')">1</button>
+            <button onclick="appendNumber('2')">2</button>
+            <button onclick="appendNumber('3')">3</button>
+            <button onclick="chooseOperator('+')" class="operator">+</button>
+
+            <button onclick="appendNumber('0')" class="zero">0</button>
+            <button onclick="appendDecimal()">.</button>
+            <button onclick="calculate()" class="equal">=</button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
